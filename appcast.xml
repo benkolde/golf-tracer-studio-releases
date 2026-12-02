@@ -4,6 +4,14 @@
 <title>Golf Tracer Studio</title>
 <!-- items -->
 <item>
+  <title>Version 1.0.8</title>
+  <pubDate>Wed, 02 Dec 2026 03:30:05 GMT</pubDate>
+  <sparkle:version>1.0.8</sparkle:version>
+  <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
+  <description><![CDATA[<p>Fixes the app window not opening after the 1.0.7 update. Includes everything from 1.0.7: the start of the line is one smooth, straight stroke off the tee, with no jumps near the top of the flight.</p>]]></description>
+  <enclosure url="https://github.com/benkolde/golf-tracer-studio-releases/releases/download/v1.0.8/GolfTracerStudio.dmg" sparkle:edSignature="wfgglukl7I9OMRx3ctih34+VAR7uZHbehw3L1V73qf/qg7/xUVLf3l+2qD2ri//86LmpG7gZQZy8KAvZXyKGAA==" length="126062582" type="application/octet-stream"/>
+</item>
+<item>
   <title>Version 1.0.6</title>
   <pubDate>Thu, 19 Nov 2026 14:52:55 GMT</pubDate>
   <sparkle:version>1.0.6</sparkle:version>
